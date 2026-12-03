@@ -1,7 +1,7 @@
 // A script wich converts the news items from the GST portal as a rss feed
 // License: GPLv3
 
-import { Atom } from "jsr:@feed/feed";
+import { Atom } from "@feed/feed";
 
 let fileName = "feed.xml";
 
